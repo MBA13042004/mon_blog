@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Mon Blog</title>
+    <title>Accueil du blog</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -19,10 +19,10 @@
 <?php foreach ($billets as $billet): ?>
     <article>
         <header>
-            <h1 class="titreBillet"><?= htmlspecialchars($billet['BIL_TITRE']) ?></h1>
-            <time><?= $billet['BIL_DATE'] ?></time>
+            <h1 class="titreBillet"><?= htmlspecialchars($billet['titre']) ?></h1>
+            <time><?= htmlspecialchars($billet['date']) ?></time>
         </header>
-        <p><?= nl2br(htmlspecialchars($billet['BIL_CONTENU'])) ?></p>
+        <p><?= nl2br(htmlspecialchars($billet['contenu'])) ?></p>
     </article>
     <hr>
 <?php endforeach; ?>
@@ -33,5 +33,6 @@
 </footer>
 
 </div>
+
 </body>
 </html>
